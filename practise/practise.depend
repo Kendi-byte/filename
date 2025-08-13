@@ -1,0 +1,28 @@
+# depslib dependency file v1.0
+1755001908 source:c:\users\kendi\onedrive\desktop\project2\practise\main.cpp
+	<iostream>
+	<fstream>
+	"crud.h"
+
+1755076928 c:\users\kendi\onedrive\desktop\project2\practise\crud.h
+
+1755076562 source:c:\users\kendi\onedrive\desktop\project2\practise\update.cpp
+	<iostream>
+	<fstream>
+	"CRUD.h"
+
+1755076635 source:c:\users\kendi\onedrive\desktop\project2\practise\create.cpp
+	<iostream>
+	<fstream>
+	"CRUD.h"
+
+1755076734 source:c:\users\kendi\onedrive\desktop\project2\practise\read.cpp
+	<iostream>
+	<fstream>
+	"CRUD.h"
+
+1755076782 source:c:\users\kendi\onedrive\desktop\project2\practise\delete.cpp
+	<iostream>
+	<cstdio>
+	"CRUD.h"
+
